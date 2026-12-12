@@ -8,3 +8,30 @@
 // কনসেপ্ট: Method overriding, calling parent methods via super.
 
 
+class Employee {
+      constructor(baseSalary) {
+            this.baseSalary = baseSalary;
+      }
+
+      calculateSalary() {
+            return this.baseSalary;
+      }
+}
+
+class Manager extends Employee {
+      constructor(baseSalary, bonus) {
+            super(baseSalary);
+            this.bonus = bonus;
+      }
+
+      calculateSalary() {
+            return super.calculateSalary() + this.bonus;
+      }
+}
+
+const employee = new Employee(50000);
+const manager = new Manager(70000, 15000);
+
+console.log("Employee Salary:", employee.calculateSalary()); // Output: 50000
+console.log("Manager Salary:", manager.calculateSalary()); // Output: 85000
+
