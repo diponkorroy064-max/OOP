@@ -8,3 +8,37 @@
 // কনসেপ্ট: Runtime polymorphism, duck typing / polymorphic dispatch.
 
 
+class CardPayment {
+    pay(amount) {
+        console.log(`Paid ${amount} using Card Payment.`);
+    }
+}
+
+class MobileBankingPayment {
+    pay(amount) {
+        console.log(`Paid ${amount} using Mobile Banking Payment.`);
+      }
+}
+
+class CashOnDelivery {
+    pay(amount) {
+        console.log(`Paid ${amount} using Cash on Delivery.`);
+    }
+}
+
+class CheckoutService {
+    processOrder(paymentMethod, amount) {
+        paymentMethod.pay(amount);
+      }
+}
+
+// Example usage:
+const checkoutService = new CheckoutService();
+const cardPayment = new CardPayment();
+const mobileBankingPayment = new MobileBankingPayment();
+const cashOnDelivery = new CashOnDelivery();
+
+checkoutService.processOrder(cardPayment, 100);
+checkoutService.processOrder(mobileBankingPayment, 200);
+checkoutService.processOrder(cashOnDelivery, 300);
+
