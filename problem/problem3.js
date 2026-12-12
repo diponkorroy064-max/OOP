@@ -9,3 +9,25 @@
 কনসেপ্ট: Class syntax, default parameters, super() before this (TDZ).
 */
 
+class Vehicle {
+  constructor(brand = "Unknown", year = 2026) {
+    this.brand = brand;
+    this.year = year;
+  }   
+}     
+
+class Car extends Vehicle {
+  constructor(brand, year, doors = 4) {
+      // this.doors = doors;
+      super(brand, year);
+      this.doors = doors;
+  }
+}
+
+// const car1 = new Car("Toyota", 2024, 4);
+const car1 = new Car("Toyota", 2024);
+const car2 = new Car();
+
+// console.log(car1);
+// console.log(car2);
+

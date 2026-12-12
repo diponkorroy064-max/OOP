@@ -1,0 +1,3 @@
+// ৯. Simulated Method Overloading(Arguments & Type Dispatch)JavaScript - এ native method overloading নেই—তাই একটি ShapeCalculator ক্লাসে calculateArea(...) মেথড এমনভাবে বানাও যা আর্গুমেন্টের সংখ্যা ও ধরনের ওপর ভিত্তি করে ভিন্নভাবে কাজ করে:১টি number আর্গুমেন্ট(radius) দিলে বৃত্তের ক্ষেত্রফল($\pi r ^ 2$) দেবে। 
+// ২টি number আর্গুমেন্ট(width, height) দিলে আয়তক্ষেত্রের ক্ষেত্রফল দেবে।১টি object আর্গুমেন্ট({ base, height }) দিলে ত্রিভুজের ক্ষেত্রফল($0.5 \times \text{ base } \times \text{ height }$) দেবে।
+// অবৈধ ইনপুটে clear error দেবে।কনসেপ্ট: Overloading patterns in JS, parameter inspection, defensive validation.
